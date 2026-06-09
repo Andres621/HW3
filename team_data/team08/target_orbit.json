@@ -1,0 +1,51 @@
+{
+  "system": "Earth-Moon",
+  "mu": 0.01215058560962404,
+  "family": "L1 planar Lyapunov",
+  "branch": "planar",
+  "source": "AUTO-07p continuation from Earth-Moon L1",
+  "auto_label": 2,
+  "team_id": "small_l1_escape02",
+  "description": "small L1 planar Lyapunov for unstable-manifold escape exercise",
+  "state0": [
+    0.8298766215,
+    0.0,
+    0.0,
+    0.0,
+    0.06186769574,
+    0.0
+  ],
+  "period": 2.703175717,
+  "CJ": 3.185075246,
+  "recommended_eps": 1e-07,
+  "target_closure_tol": 1e-10,
+  "correction": {
+    "type": "symmetric_planar_lyapunov",
+    "state_structure": "[x0, 0, 0, 0, vy0, 0]",
+    "free_indices": [
+      0,
+      4
+    ],
+    "fixed_indices": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "constraints": [
+      "y_half",
+      "vx_half"
+    ],
+    "period_mode": "fixed_period",
+    "target_residual_tol": 1e-13
+  },
+  "sampled_orbit": "target_orbit_ephemeris.csv",
+  "escape_exercise": {
+    "purpose": "After fixed-period refinement, C_J is below C_J(L1) but above C_J(L2), so L1 is open and L2 is closed until a burn lowers C_J.",
+    "CJ_L1": 3.18834111774924,
+    "CJ_L2": 3.172160460968527,
+    "suggested_escape_threshold": "C_J_after <= C_J(L2) - margin",
+    "suggested_margin": 0.001
+  },
+  "notes": "Nondimensional synodic CR3BP units. Public state and period are rounded; refine by shooting before manifold construction."
+}

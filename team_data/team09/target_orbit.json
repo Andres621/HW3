@@ -1,0 +1,44 @@
+{
+  "system": "Earth-Moon",
+  "mu": 0.01215058560962404,
+  "family": "L2 planar Lyapunov",
+  "branch": "planar",
+  "source": "AUTO-07p continuation from Earth-Moon L2",
+  "auto_label": 3,
+  "team_id": "l2lyap01",
+  "description": "small L2 planar Lyapunov",
+  "state0": [
+    1.131304716,
+    0.0,
+    0.0,
+    0.0,
+    0.1237771597,
+    0.0
+  ],
+  "period": 3.394036014,
+  "CJ_AUTO": 3.173758156,
+  "recommended_eps": 1e-07,
+  "target_closure_tol": 1e-10,
+  "correction": {
+    "type": "symmetric_planar_lyapunov",
+    "state_structure": "[x0, 0, 0, 0, vy0, 0]",
+    "free_indices": [
+      0,
+      4
+    ],
+    "fixed_indices": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "constraints": [
+      "y_half",
+      "vx_half"
+    ],
+    "period_mode": "fixed_period",
+    "target_residual_tol": 1e-13
+  },
+  "sampled_orbit": "target_orbit_ephemeris.csv",
+  "notes": "Nondimensional synodic CR3BP units. Public state and period are rounded; refine by shooting before manifold construction."
+}

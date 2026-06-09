@@ -1,0 +1,9 @@
+name: aom-3bp-hw3
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - jupyterlab

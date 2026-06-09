@@ -1,0 +1,45 @@
+{
+  "system": "Earth-Moon",
+  "mu": 0.01215058560962404,
+  "family": "L2 halo",
+  "branch": "northern",
+  "source": "AUTO-07p branch switch from the first L2 Lyapunov BP",
+  "auto_label": 1,
+  "team_id": "l2halo01",
+  "description": "small L2 northern halo",
+  "state0": [
+    1.114754717,
+    0.0,
+    0.02755044791,
+    0.0,
+    0.1922579565,
+    0.0
+  ],
+  "period": 3.402969442,
+  "CJ": 3.145530346,
+  "recommended_eps": 1e-06,
+  "target_closure_tol": 1e-10,
+  "correction": {
+    "type": "symmetric_halo",
+    "state_structure": "[x0, 0, z0, 0, vy0, 0]",
+    "free_indices": [
+      0,
+      2,
+      4
+    ],
+    "fixed_indices": [
+      1,
+      3,
+      5
+    ],
+    "constraints": [
+      "y_half",
+      "vx_half",
+      "vz_half"
+    ],
+    "period_mode": "fixed_period",
+    "target_residual_tol": 1e-13
+  },
+  "sampled_orbit": "target_orbit_ephemeris.csv",
+  "notes": "Nondimensional synodic CR3BP units. Public state and period are rounded; refine by shooting before manifold construction."
+}

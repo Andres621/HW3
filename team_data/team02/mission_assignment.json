@@ -1,0 +1,22 @@
+{
+  "team": 2,
+  "team_id": "team02",
+  "family": "A",
+  "short_title": "L1 halo stable insertion",
+  "target_id": "halo02",
+  "target_family": "L1 halo",
+  "target_branch": "northern",
+  "manifold_type": "stable",
+  "objective": "Minimize the insertion Delta-v from a Moon-vicinity arrival surface onto the stable manifold of the assigned L1 halo orbit.",
+  "surface_type": "moon_arrival_sphere",
+  "surface_definition": {
+    "center": "Moon",
+    "radius_nd": 0.015
+  },
+  "optimization_goal": "Choose the arrival-surface point and burn that minimize ||Delta v|| while placing the spacecraft on the stable manifold.",
+  "post_burn_condition": {
+    "type": "approach_target_orbit",
+    "description": "The post-burn trajectory must approach and shadow the target periodic orbit under CR3BP propagation."
+  },
+  "notes": "Use the refined target orbit and the CR3BP model only. The mission-style optimization is local at the assigned surface or section."
+}

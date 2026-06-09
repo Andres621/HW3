@@ -1,0 +1,23 @@
+{
+  "team": 6,
+  "team_id": "team06",
+  "family": "B",
+  "short_title": "L1 halo unstable departure to Earth vicinity",
+  "target_id": "halo06",
+  "target_family": "L1 halo",
+  "target_branch": "northern",
+  "manifold_type": "unstable",
+  "objective": "Use the unstable manifold of the assigned L1 halo orbit to reach an Earth-vicinity section and minimize the local burn needed to obtain the prescribed post-burn energy state.",
+  "surface_type": "x_plane",
+  "surface_definition": {
+    "x_nd": 0.15,
+    "crossing_direction": "any"
+  },
+  "optimization_goal": "At the section x = 0.15, minimize ||Delta v|| subject to C_J_after = 3.395.",
+  "post_burn_condition": {
+    "type": "target_jacobi",
+    "jacobi_after": 3.395,
+    "description": "The post-burn state must lie on the Earth-vicinity section with the prescribed Jacobi constant."
+  },
+  "notes": "Use the refined target orbit and the CR3BP model only. The mission-style optimization is local at the assigned surface or section."
+}

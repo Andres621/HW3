@@ -1,0 +1,24 @@
+{
+  "team": 8,
+  "team_id": "team08",
+  "family": "C",
+  "short_title": "L1 Lyapunov unstable departure to the exterior",
+  "target_id": "small_l1_escape02",
+  "target_family": "L1 planar Lyapunov",
+  "target_branch": "planar",
+  "manifold_type": "unstable",
+  "objective": "Use the unstable manifold of the assigned L1 Lyapunov orbit to reach the exterior neck and minimize the burn needed to leave the Earth-Moon system.",
+  "surface_type": "x_plane_at_L2",
+  "surface_definition": {
+    "x_value": "x_L2",
+    "crossing_direction": "any"
+  },
+  "optimization_goal": "At the first crossing of the section x = x_L2, minimize ||Delta v|| subject to C_J_after <= C_J(L2) - 1e-3.",
+  "post_burn_condition": {
+    "type": "jacobi_upper_bound",
+    "relative_to": "C_J(L2)",
+    "margin": -0.001,
+    "description": "The post-burn state must have enough energy to pass through the exterior L2 neck."
+  },
+  "notes": "Use the refined target orbit and the CR3BP model only. The mission-style optimization is local at the assigned surface or section."
+}
